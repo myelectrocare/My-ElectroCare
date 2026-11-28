@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TGT36GZY5Z"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TGT36GZY5Z');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="My ElectroCare - Electronics Repair & Home Service">
@@ -287,7 +295,7 @@ footer{padding:32px 15px;background:#061a33;color:#fff;text-align:center}footer 
 
 // Restore your existing Supabase project URL and public anon/publishable key before publishing.
 const SUPABASE_URL = "https://gbtqdwrrgcxomwhthban.supabase.co";
-const SUPABASE_KEY = "sb_publishable_UK8p20y1pifgQqEwxzo3Mw_Da5SKxD3";
+const SUPABASE_KEY =  "sb_publishable_UK8p20y1pifgQqEwxzo3Mw_Da5SKxD3";
 const supabaseClient = supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 
 
